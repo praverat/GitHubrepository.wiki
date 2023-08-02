@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Heading 1](#Heading-1)
-2. [Email id](#Email-id)
+2. [My Topic Subtitle](#This-is-a-long-title-for-a-place-to-link-to!)
 
 # Heading-1
 Assembly Requirement Table 
@@ -21,7 +21,7 @@ Assembly Requirement Table
 
 ## Heading 2
 
-### Heading 3
+### This is a long title for a place to link to!
 
 Welcome to the GitHub Repository wiki!
 # Emailid
