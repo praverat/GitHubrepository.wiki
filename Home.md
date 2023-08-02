@@ -1,7 +1,8 @@
 # Table of Contents
-1. [My Topic Title](#Heading-1)
+1. [Heading 1](#Heading-1)
 2. [My Topic Subtitle](#My-Topic-Subtitle)
 
+# Heading-1
 Assembly Requirement Table 
 
 | POS | QTY | 12NC | DESCRIPTION | REMARK |
