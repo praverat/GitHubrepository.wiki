@@ -1,1 +1,23 @@
-Welcome to the GitHubrepository wiki!
+# Heading 1
+
+Assembly Requirement Table 
+
+| POS | QTY | 12NC | DESCRIPTION | REMARK |
+--- | --- | ---- | --- | ---
+| A | 1 | 4022.666.9876 | METROFRAME |
+| B | 2 | 4022.636.1234 | BASEFRAME |
+
+| **Information type** | **Description** |
+ --- | ---
+| Concept | Use it to provide conceptual information, answering the question "What is this?" |
+| Task | Use it to provide instructional information, answering the question "How to do this?" |
+| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+
+![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+
+
+## Heading 2
+
+### Heading 3
+
+Welcome to the GitHub Repository wiki!
